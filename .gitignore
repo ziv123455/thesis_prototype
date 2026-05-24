@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.pyc
+.venv/
+.env
+
+5 second videos/
+5 seconds audios/
+5 seconds transcripts/
+cache_step6/
+*.mp4
+*.mp3
+
+features_numeric.csv
+dataset_manifest.csv
